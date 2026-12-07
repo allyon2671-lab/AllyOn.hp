@@ -322,6 +322,47 @@
   .plan-sub .price{ font-size:1.5rem; }
   .plan-sub-label{ font-size:0.95rem; font-weight:700; color:var(--ink); margin-bottom:1rem; }
 
+  /* ---------- MERIT / PRICE (added sections) ---------- */
+  .sec-follow{ padding-top:0; }
+  .sec-divider{ border:none; height:1px; margin:0 0 5rem; background:linear-gradient(90deg, transparent, var(--line) 20%, var(--line) 80%, transparent); }
+  .merit-grid{ display:grid; grid-template-columns:repeat(3, 1fr); gap:1.4rem; }
+  .merit-card{
+    background:var(--panel); border:1px solid var(--line); border-radius:14px;
+    padding:2rem 1.8rem; box-shadow:var(--shadow);
+  }
+  .merit-card h3{ font-family:var(--serif); font-size:1.15rem; font-weight:700; color:var(--gold); margin-bottom:0.8rem; }
+  .merit-card p{ font-size:0.95rem; color:var(--ink-muted); line-height:1.9; }
+
+  .price-wrap{ display:grid; grid-template-columns:1.7fr 1fr; gap:1.8rem; align-items:start; }
+  .price-table-wrap{ border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--bg); }
+  .price-table{ width:100%; border-collapse:collapse; }
+  .price-table th, .price-table td{ padding:1rem 1.3rem; text-align:left; border-top:1px solid var(--line); font-size:0.95rem; color:var(--ink); }
+  .price-table thead th{ background:var(--panel-hover); color:var(--ink); font-weight:700; border-top:none; font-size:0.88rem; }
+  .price-table .num{ text-align:right; white-space:nowrap; font-variant-numeric:tabular-nums; }
+  .price-table tr.ours td{ background:var(--panel); font-weight:700; border-top:1px solid var(--gold); }
+  .price-table tr.ours td:first-child{ box-shadow:inset 3px 0 0 var(--gold); }
+  .price-table tr.ours .num{ color:var(--gold); }
+  .price-card{
+    background:var(--panel); border:1px solid var(--gold); border-radius:14px;
+    padding:2rem 1.8rem; box-shadow:0 24px 60px -28px rgba(212,175,110,0.35), var(--shadow);
+  }
+  .price-card .label{ font-size:0.82rem; color:var(--gold); margin-bottom:0.4rem; }
+  .price-card .value{ font-family:var(--serif); font-size:1.7rem; font-weight:700; color:var(--ink); margin-bottom:1.4rem; }
+  .price-card .value.ours{ color:var(--gold); margin-bottom:0; }
+  .price-source{ font-size:0.76rem; color:var(--ink-muted); margin-top:1.8rem; }
+
+  /* ---------- BENEFIT (ホームページの利点) ---------- */
+  .benefit-list{ list-style:none; display:grid; gap:0.9rem; max-width:900px; margin:0 auto; }
+  .benefit-item{
+    display:grid; grid-template-columns:3.2rem 1.25fr 1fr; align-items:center; gap:1rem;
+    background:var(--panel); border:1px solid var(--line); border-radius:12px;
+    padding:1.2rem 1.6rem; transition:background 0.3s ease, border-color 0.3s ease;
+  }
+  .benefit-item:hover{ background:var(--panel-hover); border-color:var(--gold-soft); }
+  .benefit-num{ font-family:var(--serif); font-size:1.5rem; font-weight:700; color:var(--gold); }
+  .benefit-title{ font-weight:700; font-size:1rem; color:var(--ink); }
+  .benefit-desc{ font-size:0.92rem; color:var(--ink-muted); }
+
   /* ---------- FAQ ---------- */
   .faq-item{ border-top:1px solid var(--line); }
   .faq-item:last-child{ border-bottom:1px solid var(--line); }
@@ -414,6 +455,10 @@
     .features{ grid-template-columns:1fr; }
     .plans{ grid-template-columns:1fr; }
     .plan-group-body{ grid-template-columns:1fr; }
+    .merit-grid{ grid-template-columns:1fr; }
+    .price-wrap{ grid-template-columns:1fr; }
+    .benefit-item{ grid-template-columns:2.6rem 1fr; padding:1.1rem 1.2rem; row-gap:0.3rem; }
+    .benefit-desc{ grid-column:2; }
   }
   @media (max-width:680px){
     .hero-copy h1{ font-size:clamp(1.05rem, 5.4vw, 1.5rem); }
@@ -556,6 +601,68 @@
     </div>
   </section>
 
+  <section id="benefit" class="sec-follow">
+    <div class="wrap">
+      <hr class="sec-divider">
+      <div class="section-head center">
+        <span class="eyebrow">Benefit</span>
+        <h2>ホームページがもたらす5つのメリット</h2>
+      </div>
+      <ol class="benefit-list">
+        <li class="benefit-item">
+          <span class="benefit-num">01</span>
+          <span class="benefit-title">信頼性とブランドイメージの向上</span>
+          <span class="benefit-desc">お店の信用と雰囲気を、正確に伝えます</span>
+        </li>
+        <li class="benefit-item">
+          <span class="benefit-num">02</span>
+          <span class="benefit-title">24時間365日の集客・情報発信</span>
+          <span class="benefit-desc">営業時間外でも、情報を休まず届けます</span>
+        </li>
+        <li class="benefit-item">
+          <span class="benefit-num">03</span>
+          <span class="benefit-title">検索エンジンからの新規顧客の集客</span>
+          <span class="benefit-desc">検索から、新しいお客様に来てもらえます</span>
+        </li>
+        <li class="benefit-item">
+          <span class="benefit-num">04</span>
+          <span class="benefit-title">ポータルサイトへの依存度低下とコスト削減</span>
+          <span class="benefit-desc">掲載料や手数料を、抑えられます</span>
+        </li>
+        <li class="benefit-item">
+          <span class="benefit-num">05</span>
+          <span class="benefit-title">SNSとの相乗効果</span>
+          <span class="benefit-desc">SNSで知った人を、来店につなげます</span>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="merit" class="sec-follow">
+    <div class="wrap">
+      <hr class="sec-divider">
+      <div class="section-head center">
+        <span class="eyebrow">Merit</span>
+        <h2>1ページにまとめるメリット</h2>
+        <p>メニューからアクセスまで、必要な情報を1つのページに集めます。</p>
+      </div>
+      <div class="merit-grid">
+        <div class="merit-card">
+          <h3>一目で分かる</h3>
+          <p>メニュー、アクセス、SNSまで、スクロールするだけで確認できます。</p>
+        </div>
+        <div class="merit-card">
+          <h3>スマホで見やすい</h3>
+          <p>ページを行き来せず、縦にスクロールするだけで見られます。</p>
+        </div>
+        <div class="merit-card">
+          <h3>低価格・更新がラク</h3>
+          <p>ページ数が少ないぶん、制作も更新も手間が少なく、料金を抑えられます。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="alt" id="plans">
     <div class="wrap">
       <div class="section-head center">
@@ -615,6 +722,39 @@
     </div>
   </section>
 
+  <section class="alt sec-follow" id="price" style="padding-bottom:3rem;">
+    <div class="wrap">
+      <hr class="sec-divider">
+      <div class="section-head center">
+        <span class="eyebrow">Price</span>
+        <h2>制作費を他社と比べると</h2>
+      </div>
+      <div class="price-wrap">
+        <div class="price-table-wrap">
+          <table class="price-table">
+            <thead>
+              <tr><th>他社: 5ページ構成の掲載価格</th><th class="num">制作費</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>他社A</td><td class="num">260,000円</td></tr>
+              <tr><td>他社B</td><td class="num">120,120円</td></tr>
+              <tr><td>他社C</td><td class="num">114,400円</td></tr>
+              <tr><td>他社D</td><td class="num">109,200円</td></tr>
+              <tr class="ours"><td>AllyON(1ページ構成・制作のみ)</td><td class="num">55,000円</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="price-card">
+          <div class="label">他社の掲載例(5ページ構成)</div>
+          <div class="value">約11万〜26万円</div>
+          <div class="label">AllyONの制作のみ(1ページ構成)</div>
+          <div class="value ours">55,000円(税込)</div>
+        </div>
+      </div>
+      <p class="price-source">出典: ミツモア掲載の制作会社4社の価格(原稿作成・校正込み、2026年11月確認)。AllyONは1ページ構成・税込</p>
+    </div>
+  </section>
+
   <section class="alt" id="faq">
     <div class="wrap">
       <div class="section-head center">
@@ -629,6 +769,13 @@
             <span class="faq-ring"></span>
           </button>
           <div class="faq-a"><p>打ち合わせから公開まで、目安として2〜3週間程度です。掲載内容のご準備状況によって前後します。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">
+            最短でいつから公開できますか?
+            <span class="faq-ring"></span>
+          </button>
+          <div class="faq-a"><p>お客様の準備(写真や掲載内容など)が整った日を0日目として、最短で翌日から公開できます。</p></div>
         </div>
         <div class="faq-item">
           <button class="faq-q">
