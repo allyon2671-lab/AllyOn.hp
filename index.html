@@ -363,6 +363,16 @@
   .benefit-title{ font-weight:700; font-size:1rem; color:var(--ink); }
   .benefit-desc{ font-size:0.92rem; color:var(--ink-muted); }
 
+  /* ---------- REASON (低価格の理由) ---------- */
+  .reason-banner{
+    max-width:900px; margin:0 auto 2rem; text-align:center;
+    background:var(--panel); border:1px solid var(--gold); border-radius:14px;
+    padding:1.8rem 1.6rem; box-shadow:0 24px 60px -28px rgba(212,175,110,0.35), var(--shadow);
+    font-family:var(--serif); font-size:clamp(1.05rem, 2.2vw, 1.35rem); font-weight:700; line-height:1.8; color:var(--ink);
+  }
+  .reason-banner strong{ color:var(--gold); }
+  .reason-no{ display:block; font-family:var(--latin); font-style:italic; letter-spacing:0.2em; font-size:0.72rem; color:var(--gold); text-transform:uppercase; margin-bottom:0.6rem; }
+
   /* ---------- FAQ ---------- */
   .faq-item{ border-top:1px solid var(--line); }
   .faq-item:last-child{ border-bottom:1px solid var(--line); }
@@ -464,6 +474,7 @@
     .hero-copy h1{ font-size:clamp(1.05rem, 5.4vw, 1.5rem); }
     .section-head h2{ font-size:clamp(1.05rem, 4.6vw, 1.4rem); line-height:1.5; }
     .cta-section h2{ font-size:clamp(1.05rem, 4.6vw, 1.4rem); }
+    .reason-banner{ font-size:0.9rem; padding:1.4rem 0.9rem; }
     nav.links{
       position:fixed; top:0; right:0; height:100vh; width:78vw; max-width:320px;
       background:var(--bg-alt); flex-direction:column; align-items:flex-start;
@@ -693,7 +704,7 @@
           <div class="plan-group-body">
             <div class="plan-sub">
               <div class="plan-sub-label">月間プラン</div>
-              <div class="price">初期費用¥33,000<small>+ 月額¥5,500（税込）</small></div>
+              <div class="price">初期費用¥33,000<small>+ 月額¥6,600（税込）</small></div>
               <ul>
                 <li><span class="check">✓</span>制作のみプランの内容をすべて含む</li>
                 <li><span class="check">✓</span>掲載内容の編集・修正を代行</li>
@@ -706,8 +717,8 @@
             <div class="plan-sub featured">
               <div class="plan-badge">お得</div>
               <div class="plan-sub-label">年間プラン</div>
-              <div class="price">年間¥88,000<small>初期費用込み・税込</small></div>
-              <div class="plan-breakdown">初期費用¥33,000 + 月額¥5,500×12ヶ月分のうち2ヶ月無料</div>
+              <div class="price">年間¥99,000<small>初期費用込み・税込</small></div>
+              <div class="plan-breakdown">初期費用¥33,000 + 月額¥6,600×12ヶ月分のうち2ヶ月無料</div>
               <ul>
                 <li><span class="check">✓</span>月間プランの内容をすべて含む</li>
                 <li><span class="check">✓</span>年間契約で月額料金2ヶ月分が無料</li>
@@ -752,6 +763,37 @@
         </div>
       </div>
       <p class="price-source">出典: ミツモア掲載の制作会社4社の価格(原稿作成・校正込み、2026年11月確認)。AllyONは1ページ構成・税込</p>
+    </div>
+  </section>
+
+  <section class="alt sec-follow" id="reason" style="padding-bottom:3rem;">
+    <div class="wrap">
+      <hr class="sec-divider">
+      <div class="section-head center">
+        <span class="eyebrow">Reason</span>
+        <h2>なぜ低価格でお届けできるのか</h2>
+        <p>理由はシンプルです。1ページにまとめて、必要な情報だけに絞っているからです。</p>
+      </div>
+      <div class="reason-banner">
+        <strong>1ページにまとめる</strong>から、費用を抑えて、<br>必要な情報だけを簡潔に発信できます。
+      </div>
+      <div class="merit-grid">
+        <div class="merit-card">
+          <span class="reason-no">Point 01</span>
+          <h3>制作の手間を絞れる</h3>
+          <p>ページ数が少ないぶん、デザインや制作、確認の手間が少なくなり、制作費を抑えられます。</p>
+        </div>
+        <div class="merit-card">
+          <span class="reason-no">Point 02</span>
+          <h3>必要な情報だけを簡潔に</h3>
+          <p>メニュー、アクセス、SNSなど、お客様が知りたい情報に絞って発信するので、見る人にも伝わりやすくなります。</p>
+        </div>
+        <div class="merit-card">
+          <span class="reason-no">Point 03</span>
+          <h3>更新・運用もシンプル</h3>
+          <p>更新するのは1ページだけ。手間が少ないので、公開後の運用にかかる費用も抑えられます。</p>
+        </div>
+      </div>
     </div>
   </section>
 
