@@ -503,6 +503,14 @@
 
   ::selection{ background:var(--gold-soft); color:var(--ink); }
   a:focus-visible, button:focus-visible{ outline:2px solid var(--gold); outline-offset:3px; }
+
+  /* ---------- SALE PRICE (割引表示) ---------- */
+  .price-label{ font-family:var(--sans); font-size:0.88rem; font-weight:700; color:var(--ink-muted); margin-bottom:0.3rem; display:flex; align-items:center; gap:0.6rem; }
+  .price-off{ font-size:0.68rem; font-weight:700; color:#1a1204; background:var(--gold-fill); border-radius:999px; padding:0.15rem 0.7rem; letter-spacing:0.03em; }
+  .price-row{ display:flex; flex-wrap:wrap; align-items:baseline; gap:0.3rem 0.6rem; }
+  .price-old{ font-family:var(--sans); font-size:0.95rem; font-weight:400; color:var(--ink-muted); text-decoration:line-through; text-decoration-thickness:1px; opacity:0.85; }
+  .price-arrow{ font-family:var(--sans); font-size:1rem; color:var(--gold); }
+  .price-new{ color:var(--gold); }
 </style>
 </head>
 <body>
@@ -649,31 +657,6 @@
     </div>
   </section>
 
-  <section id="merit" class="sec-follow">
-    <div class="wrap">
-      <hr class="sec-divider">
-      <div class="section-head center">
-        <span class="eyebrow">Merit</span>
-        <h2>1ページにまとめるメリット</h2>
-        <p>メニューからアクセスまで、必要な情報を1つのページに集めます。</p>
-      </div>
-      <div class="merit-grid">
-        <div class="merit-card">
-          <h3>一目で分かる</h3>
-          <p>メニュー、アクセス、SNSまで、スクロールするだけで確認できます。</p>
-        </div>
-        <div class="merit-card">
-          <h3>スマホで見やすい</h3>
-          <p>ページを行き来せず、縦にスクロールするだけで見られます。</p>
-        </div>
-        <div class="merit-card">
-          <h3>低価格・更新がラク</h3>
-          <p>ページ数が少ないぶん、制作も更新も手間が少なく、料金を抑えられます。</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <section class="alt" id="plans">
     <div class="wrap">
       <div class="section-head center">
@@ -684,7 +667,7 @@
       <div class="plans plans-grouped">
         <div class="plan">
           <h3>制作プラン</h3>
-          <div class="price">¥55,000<small>税込／月額費用なし</small></div>
+          <div class="price"><div class="price-row"><span class="price-old">¥55,000</span><span class="price-arrow">→</span><span class="price-new">¥22,000</span></div><small>税込／月額費用なし</small></div>
           <ul>
             <li><span class="check">✓</span>ヒアリングからデザイン制作まで</li>
             <li><span class="check">✓</span>1ページのホームページを公開</li>
@@ -704,7 +687,7 @@
           <div class="plan-group-body">
             <div class="plan-sub">
               <div class="plan-sub-label">月間プラン</div>
-              <div class="price">初期費用¥33,000<small>+ 月額¥5,500（税込）</small></div>
+              <div class="price"><div class="price-label">初期費用<span class="price-off">半額</span></div><div class="price-row"><span class="price-old">¥33,000</span><span class="price-arrow">→</span><span class="price-new">¥16,500</span></div><small>+ 月額¥4,400（税込）</small></div>
               <ul>
                 <li><span class="check">✓</span>制作のみプランの内容をすべて含む</li>
                 <li><span class="check">✓</span>掲載内容の編集・修正を代行</li>
@@ -717,8 +700,8 @@
             <div class="plan-sub featured">
               <div class="plan-badge">お得</div>
               <div class="plan-sub-label">年間プラン</div>
-              <div class="price">年間¥88,000<small>初期費用込み・税込</small></div>
-              <div class="plan-breakdown">初期費用¥33,000 + 月額¥5,500×12ヶ月分のうち2ヶ月無料</div>
+              <div class="price"><div class="price-label">年間<span class="price-off">初期費用なし</span></div><div class="price-row"><span class="price-old">¥77,000</span><span class="price-arrow">→</span><span class="price-new">¥44,000</span></div><small>税込</small></div>
+              <div class="plan-breakdown">初期費用なし ＋ 月額¥4,400×12ヶ月分のうち2ヶ月無料</div>
               <ul>
                 <li><span class="check">✓</span>月間プランの内容をすべて含む</li>
                 <li><span class="check">✓</span>年間契約で月額料金2ヶ月分が無料</li>
@@ -949,3 +932,4 @@
 
 </body>
 </html>
+
