@@ -511,6 +511,17 @@
   .price-old{ font-family:var(--sans); font-size:0.95rem; font-weight:400; color:var(--ink-muted); text-decoration:line-through; text-decoration-thickness:1px; opacity:0.85; }
   .price-arrow{ font-family:var(--sans); font-size:1rem; color:var(--gold); }
   .price-new{ color:var(--gold); }
+
+  /* ---------- LAUNCH BANNER (安い理由) ---------- */
+  .launch-banner{
+    max-width:900px; margin:0 auto 2.6rem; text-align:center;
+    background:var(--panel); border:1px solid var(--gold); border-radius:14px;
+    padding:1.8rem 1.8rem 1.9rem; box-shadow:0 24px 60px -28px rgba(212,175,110,0.35), var(--shadow);
+  }
+  .launch-label{ display:inline-block; font-family:var(--latin); font-style:italic; letter-spacing:0.2em; font-size:0.72rem; color:#1a1204; background:var(--gold-fill); border-radius:999px; padding:0.2rem 1rem; text-transform:uppercase; margin-bottom:0.9rem; }
+  .launch-title{ font-family:var(--serif); font-weight:700; font-size:clamp(1.05rem,2.2vw,1.35rem); line-height:1.7; color:var(--ink); margin-bottom:0.7rem; }
+  .launch-text{ font-size:0.95rem; line-height:1.9; color:var(--ink-muted); max-width:42em; margin:0 auto; }
+  @media (max-width:680px){ .launch-banner{ padding:1.4rem 1rem 1.5rem; } .launch-title{ font-size:0.86rem; letter-spacing:-0.02em; } .launch-text{ font-size:0.88rem; text-align:left; } }
 </style>
 </head>
 <body>
@@ -662,6 +673,12 @@
       <div class="section-head center">
         <span class="eyebrow">Plan</span>
         <h2>ご予算や運用スタイルに合わせて<br>プランをご用意</h2>
+      </div>
+
+      <div class="launch-banner">
+        <span class="launch-label">Launch Price</span>
+        <p class="launch-title">いまの価格は、AllyONのスタート記念価格です</p>
+        <p class="launch-text">AllyONは始めたばかりのサービスです。まずは一社でも多くの個人店さまのお役に立ち、実績を積み重ねていきたいという想いから、通常価格(取り消し線の金額)より特別にお安くご提供しています。</p>
       </div>
 
       <div class="plans plans-grouped">
@@ -932,4 +949,3 @@
 
 </body>
 </html>
-
